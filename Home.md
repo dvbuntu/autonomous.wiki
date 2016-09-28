@@ -4,6 +4,6 @@ Autonomous driving project for A+PRS Autonomous Power Racing Series
 
 [Getting started]()
 
-[How to start]()
+[How to start](how_to_start)
 
 [How to make a data collection for training unit]()
