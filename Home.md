@@ -1,5 +1,6 @@
 Autonomous driving project for A+PRS Autonomous Power Racing Series
-[Notes from Sparkfun](Notes-from-APRS-Sparkfun)
+
+[Notes, questions, problems, decisions](Notes-from-APRS-Sparkfun)
 
 [Getting started]()
 
